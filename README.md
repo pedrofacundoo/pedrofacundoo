@@ -1,16 +1,15 @@
-## Hi there 👋
+### Hi, I'm Pedro 👋
 
-<!--
-**pedrofacundoo/pedrofacundoo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Science student at UFG (Brazil), co-founder & CTO of **GPA Performance** (athlete evaluation platform for youth soccer clubs in the US) and research fellow at **CEIA/UFG**, preparing data to train document-reading AI models.
 
-Here are some ideas to get you started:
+🎓 Bringing tech into schools with **A+ Dicas**, a gradual-hints learning platform
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🤖 Working with multi-agent AI systems and AI-assisted development
+
+🎤 Workshop speaker at AI Brasil Experience 2026
+
+**Stack:** TypeScript · JavaScript · C · Next.js · NestJS · PostgreSQL · Git
+
+**Languages:** Portuguese (native) · English (C1) · Spanish (intermediate)
+
+📫 [LinkedIn](https://www.linkedin.com/in/pedro-facundo) · pfacs@hotmail.com
